@@ -1,0 +1,759 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HomeMart - Discover beautiful furniture and home decor for every space.">
+    <title>HomeMart | Furniture & Home Decor</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement-bar">
+        <p>Free delivery on orders above ₹25,000 | Bring comfort home!</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-couch"></i>
+                Home<span>Mart</span>
+            </a>
+
+            <nav class="nav-links" id="mainNav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#products" class="nav-link">Shop</a>
+                <a href="#collections" class="nav-link">Collections</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn" id="searchToggle" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="count-badge" id="wishlistCount">0</span>
+                </button>
+
+                <button class="icon-btn" id="accountBtn" aria-label="Account">
+                    <i class="fa-regular fa-user"></i>
+                </button>
+
+                <button class="icon-btn cart-icon" id="cartBtn" aria-label="Shopping cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="count-badge" id="cartCount">0</span>
+                </button>
+
+                <button class="hamburger" id="menuToggle" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="search-bar container" id="searchBar">
+            <input type="search" id="globalSearch" placeholder="Search sofas, beds, tables...">
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HOME HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+                    <span class="eyebrow">MAKE YOUR HOUSE A HOME</span>
+
+                    <h1>Comfort Meets <span>Beautiful Living.</span></h1>
+
+                    <p>
+                        Discover thoughtfully designed furniture and elegant
+                        home decor that make every corner feel special.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-primary">
+                            Explore Collection <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#about" class="btn btn-outline">
+                            Discover Our Story
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <strong>500+</strong>
+                            <span>Products</span>
+                        </div>
+
+                        <div>
+                            <strong>10k+</strong>
+                            <span>Happy Homes</span>
+                        </div>
+
+                        <div>
+                            <strong>4.9/5</strong>
+                            <span>Customer Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000" alt="Elegant modern living room">
+
+                    <div class="hero-floating-card">
+                        <i class="fa-solid fa-star"></i>
+                        <div>
+                            <strong>Designed for Living</strong>
+                            <span>Style. Comfort. Quality.</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section categories-section" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">EXPLORE OUR WORLD</span>
+                        <h2>Shop by Category</h2>
+                    </div>
+
+                    <a href="#products" class="text-link">
+                        View All <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="category-grid">
+
+                    <button class="category-card" data-category="Living Room">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="Living room furniture">
+                        <span>Living Room</span>
+                        <small>Sofas, tables & more</small>
+                    </button>
+
+                    <button class="category-card" data-category="Bedroom">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600" alt="Bedroom furniture">
+                        <span>Bedroom</span>
+                        <small>Beds, wardrobes & more</small>
+                    </button>
+
+                    <button class="category-card" data-category="Dining & Kitchen">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Dining room furniture">
+                        <span>Dining & Kitchen</span>
+                        <small>Tables, chairs & more</small>
+                    </button>
+
+                    <button class="category-card" data-category="Office & Decor">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600" alt="Office furniture">
+                        <span>Office & Decor</span>
+                        <small>Desks, lamps & more</small>
+                    </button>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="section products-section" id="products">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">OUR BEST PICKS</span>
+                        <h2>Featured Furniture</h2>
+                        <p>Find pieces that bring your space to life.</p>
+                    </div>
+                </div>
+
+                <div class="product-toolbar">
+
+                    <div class="product-tabs" id="productTabs">
+                        <button class="filter-tab active" data-category="All">All Products</button>
+                        <button class="filter-tab" data-category="Living Room">Living Room</button>
+                        <button class="filter-tab" data-category="Bedroom">Bedroom</button>
+                        <button class="filter-tab" data-category="Dining & Kitchen">Dining</button>
+                        <button class="filter-tab" data-category="Office & Decor">Office & Decor</button>
+                    </div>
+
+                    <select id="sortProducts" aria-label="Sort products">
+                        <option value="default">Sort By</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="rating">Top Rated</option>
+                        <option value="name">Name</option>
+                    </select>
+
+                </div>
+
+                <!-- FILTERS -->
+                <div class="filter-panel">
+
+                    <select id="materialFilter">
+                        <option value="">All Materials</option>
+                        <option value="Wood">Wood</option>
+                        <option value="Fabric">Fabric</option>
+                        <option value="Metal">Metal</option>
+                        <option value="Engineered Wood">Engineered Wood</option>
+                        <option value="Foam">Foam</option>
+                        <option value="Canvas">Canvas</option>
+                    </select>
+
+                    <select id="colorFilter">
+                        <option value="">All Colors</option>
+                        <option value="Brown">Brown</option>
+                        <option value="Beige">Beige</option>
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Green">Green</option>
+                        <option value="Gold">Gold</option>
+                        <option value="Multi">Multi</option>
+                    </select>
+
+                    <select id="priceFilter">
+                        <option value="">All Prices</option>
+                        <option value="under5000">Under ₹5,000</option>
+                        <option value="5000-10000">₹5,000 - ₹10,000</option>
+                        <option value="10000-20000">₹10,000 - ₹20,000</option>
+                        <option value="above20000">Above ₹20,000</option>
+                    </select>
+
+                    <button class="btn btn-outline btn-small" id="clearFilters">
+                        Clear Filters
+                    </button>
+
+                </div>
+
+                <div class="product-grid" id="productGrid"></div>
+
+                <div class="empty-state" id="productEmpty" hidden>
+                    <i class="fa-solid fa-couch"></i>
+                    <h3>No products found</h3>
+                    <p>Try changing your search or filters.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEASONAL OFFER -->
+        <section class="offer-section" id="collections">
+            <div class="container offer-container">
+
+                <div class="offer-content">
+                    <span class="eyebrow">LIMITED TIME OFFER</span>
+                    <h2>Make Room for Something Beautiful.</h2>
+                    <p>Enjoy up to 30% off on selected furniture collections.</p>
+
+                    <a href="#products" class="btn btn-light">
+                        Shop the Sale <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="offer-image">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900" alt="Beautiful furniture collection">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ROOM DESIGN STUDIO -->
+        <section class="section room-section" id="roomStudio">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">PLAN YOUR SPACE</span>
+                        <h2>Room Design Studio</h2>
+                        <p>Preview furniture styles and imagine your ideal room.</p>
+                    </div>
+                </div>
+
+                <div class="room-studio">
+
+                    <div class="room-preview" id="roomPreview">
+                        <img id="roomImage" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000" alt="Room preview">
+                        <div class="room-preview-label">Your inspiration space</div>
+                    </div>
+
+                    <div class="room-controls">
+
+                        <h3>Choose Your Room</h3>
+                        <p>Select a room style to explore different interiors.</p>
+
+                        <div class="room-options" id="roomOptions">
+                            <button class="room-option active" data-room="living">Living Room</button>
+                            <button class="room-option" data-room="bedroom">Bedroom</button>
+                            <button class="room-option" data-room="dining">Dining Room</button>
+                        </div>
+
+                        <h3>Choose a Style</h3>
+
+                        <div class="style-options" id="styleOptions">
+                            <button class="style-option active" data-style="modern">Modern</button>
+                            <button class="style-option" data-style="classic">Classic</button>
+                            <button class="style-option" data-style="minimal">Minimal</button>
+                        </div>
+
+                        <p class="room-note">
+                            Explore room inspiration and find furniture that matches your style.
+                        </p>
+
+                        <a href="#products" class="btn btn-primary">Shop Furniture</a>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BENEFITS -->
+        <section class="section benefits-section">
+            <div class="container">
+
+                <div class="section-heading centered">
+                    <span class="eyebrow">THE HOMEMART PROMISE</span>
+                    <h2>Why Choose HomeMart?</h2>
+                    <p>We make beautiful living simple and comfortable.</p>
+                </div>
+
+                <div class="benefits-grid">
+
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-gem"></i>
+                        <h3>Quality Craftsmanship</h3>
+                        <p>Thoughtfully selected pieces designed for lasting comfort.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <h3>Reliable Delivery</h3>
+                        <p>Convenient delivery options for your home.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-leaf"></i>
+                        <h3>Conscious Choices</h3>
+                        <p>Discover beautiful designs with sustainability in mind.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-headset"></i>
+                        <h3>Friendly Support</h3>
+                        <p>We're here to help you make the right choice.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="container about-container">
+
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Elegant home interior">
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow">OUR STORY</span>
+                    <h2>Creating Spaces That Feel Like Home.</h2>
+
+                    <p>
+                        At HomeMart, we believe furniture is more than just
+                        something you place in a room. It is part of the
+                        memories, moments and everyday comfort that make a
+                        house feel like home.
+                    </p>
+
+                    <p>
+                        Our collection brings together thoughtful design,
+                        craftsmanship and timeless style.
+                    </p>
+
+                    <a href="#contact" class="btn btn-primary">Know More About Us</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section testimonials-section" id="testimonials">
+            <div class="container">
+
+                <div class="section-heading centered">
+                    <span class="eyebrow">HAPPY HOMES</span>
+                    <h2>What Our Customers Say</h2>
+                </div>
+
+                <div class="testimonial-card" id="testimonialCard">
+
+                    <div class="testimonial-stars">★★★★★</div>
+
+                    <p id="testimonialText"></p>
+                    <h4 id="testimonialName"></h4>
+                    <span id="testimonialLocation"></span>
+
+                    <div class="testimonial-controls">
+                        <button id="testimonialPrev" aria-label="Previous testimonial">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+
+                        <div id="testimonialDots"></div>
+
+                        <button id="testimonialNext" aria-label="Next testimonial">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter-section">
+            <div class="container newsletter-container">
+
+                <div>
+                    <span class="eyebrow">STAY INSPIRED</span>
+                    <h2>Bring Beautiful Ideas to Your Inbox.</h2>
+                    <p>Subscribe for new collections, home inspiration and special offers.</p>
+                </div>
+
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-couch"></i>
+                    Home<span>Mart</span>
+                </a>
+
+                <p>Beautiful furniture. Comfortable living. Make every space feel like home.</p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Shop</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Customer Care</h3>
+                <a href="#" id="footerAccount">My Account</a>
+                <a href="#" id="footerOrders">Order History</a>
+                <a href="#" id="footerTracking">Track Order</a>
+                <a href="#" id="footerWishlist">Wishlist</a>
+                <a href="mailto:hello@homemart.example">Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Information</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Chennai, Tamil Nadu, India</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-envelope"></i> hello@homemart.example</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Sat: 9 AM - 8 PM</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> HomeMart. All rights reserved.</p>
+            <p>Designed with comfort in mind.</p>
+        </div>
+    </footer>
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div class="modal" id="productModal">
+        <div class="modal-content product-modal-content">
+            <button class="modal-close" id="closeProductModal" aria-label="Close">&times;</button>
+            <div id="productDetailContent"></div>
+        </div>
+    </div>
+
+    <!-- CART DRAWER -->
+    <div class="overlay" id="cartOverlay"></div>
+
+    <aside class="side-drawer" id="cartDrawer">
+
+        <div class="drawer-header">
+            <h2><i class="fa-solid fa-bag-shopping"></i> Your Cart</h2>
+            <button class="modal-close" id="closeCart" aria-label="Close cart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">₹0</strong>
+            </div>
+
+            <p class="cart-shipping-note">Shipping and taxes calculated at checkout.</p>
+
+            <button class="btn btn-primary btn-block" id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+
+            <button class="btn btn-outline btn-block" id="continueShopping">
+                Continue Shopping
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- WISHLIST MODAL -->
+    <div class="modal" id="wishlistModal">
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeWishlist">&times;</button>
+
+            <h2>My Wishlist</h2>
+            <div id="wishlistItems"></div>
+
+        </div>
+    </div>
+
+    <!-- LOGIN AND REGISTER MODAL -->
+    <div class="modal" id="authModal">
+        <div class="modal-content auth-modal-content">
+
+            <button class="modal-close" id="closeAuth">&times;</button>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-auth="login">Login</button>
+                <button class="auth-tab" data-auth="register">Register</button>
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm" class="auth-form">
+
+                <h2>Welcome Back!</h2>
+                <p>Sign in to your HomeMart account.</p>
+
+                <label for="loginEmail">Email Address</label>
+                <input type="email" id="loginEmail" required placeholder="Enter your email">
+
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" required placeholder="Enter your password">
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    Login
+                </button>
+
+                <p class="auth-switch">
+                    New to HomeMart?
+                    <button type="button" data-switch-auth="register">Create Account</button>
+                </p>
+
+            </form>
+
+            <!-- REGISTER FORM -->
+            <form id="registerForm" class="auth-form" hidden>
+
+                <h2>Create Your Account</h2>
+                <p>Join HomeMart and make your home beautiful.</p>
+
+                <label for="registerName">Full Name</label>
+                <input type="text" id="registerName" required placeholder="Enter your name">
+
+                <label for="registerEmail">Email Address</label>
+                <input type="email" id="registerEmail" required placeholder="Enter your email">
+
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword" required minlength="6" placeholder="Minimum 6 characters">
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    Create Account
+                </button>
+
+                <p class="auth-switch">
+                    Already registered?
+                    <button type="button" data-switch-auth="login">Login</button>
+                </p>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content checkout-modal-content">
+
+            <button class="modal-close" id="closeCheckout">&times;</button>
+
+            <h2>Secure Checkout</h2>
+            <p class="checkout-intro">Complete your details to place your order.</p>
+
+            <form id="checkoutForm">
+
+                <h3>Shipping Address</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+                        <label for="shippingName">Full Name</label>
+                        <input type="text" id="shippingName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="shippingPhone">Phone Number</label>
+                        <input type="tel" id="shippingPhone" required pattern="[0-9]{10}" maxlength="10">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="shippingEmail">Email Address</label>
+                        <input type="email" id="shippingEmail" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="shippingAddress">House / Street Address</label>
+                        <textarea id="shippingAddress" required rows="2"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="shippingCity">City</label>
+                        <input type="text" id="shippingCity" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="shippingPincode">PIN Code</label>
+                        <input type="text" id="shippingPincode" required pattern="[0-9]{6}" maxlength="6">
+                    </div>
+
+                </div>
+
+                <h3>Delivery Schedule</h3>
+
+                <div class="form-group">
+                    <label for="deliveryDate">Preferred Delivery Date</label>
+                    <input type="date" id="deliveryDate" required>
+                </div>
+
+                <h3>Payment Method</h3>
+
+                <div class="payment-options">
+                    <label>
+                        <input type="radio" name="payment" value="Cash on Delivery" checked>
+                        Cash on Delivery
+                    </label>
+
+                    <label>
+                        <input type="radio" name="payment" value="UPI (Demo)">
+                        UPI (Demo)
+                    </label>
+
+                    <label>
+                        <input type="radio" name="payment" value="Card (Demo)">
+                        Card (Demo)
+                    </label>
+                </div>
+
+                <div class="checkout-summary">
+                    <div>
+                        <span>Order Total</span>
+                        <strong id="checkoutTotal">₹0</strong>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    Place Order
+                </button>
+
+                <p class="demo-note">Demo checkout only. No real payment will be processed.</p>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- ACCOUNT MODAL -->
+    <div class="modal" id="accountModal">
+        <div class="modal-content account-modal-content">
+
+            <button class="modal-close" id="closeAccount">&times;</button>
+
+            <h2>My Account</h2>
+            <div id="accountContent"></div>
+
+        </div>
+    </div>
+
+    <!-- ORDER TRACKING MODAL -->
+    <div class="modal" id="trackingModal">
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeTracking">&times;</button>
+
+            <h2>Track Your Order</h2>
+
+            <form id="trackingForm">
+
+                <label for="trackingOrderId">Order ID</label>
+                <input type="text" id="trackingOrderId" placeholder="Enter your order ID" required>
+
+                <button class="btn btn-primary btn-block" type="submit">
+                    Track Order
+                </button>
+
+            </form>
+
+            <div id="trackingResult"></div>
+
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATIONS -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
